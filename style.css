@@ -1,0 +1,36 @@
+table{
+  border: 15px solid gray;  
+}
+
+.login{
+    background-image: url("pictures/key.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border: 10px solid rgb(10, 156, 10);
+    border-radius: 10px;
+    width: 400px;
+    padding: 10px;
+    font-size: 18px;
+}
+
+.form{
+    border: 12px solid rgb(166, 166, 166);
+    font-size: 16px;
+}
+
+.registration{
+    background-image: url("pictures/sky.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border: 10px solid rgb(10, 156, 10);
+    border-radius: 10px;
+    color: white;
+    width: 400px;
+    padding: 10px;
+    font-size: 22px;
+}
+.reg{
+    padding-top: 20px;
+}
